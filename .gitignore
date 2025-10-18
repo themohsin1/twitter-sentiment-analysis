@@ -1,0 +1,11 @@
+# Ignore Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Ignore large or sensitive files
+*.csv
+*.pkl
+
+# Ignore cache & temp files
+__pycache__/
+.DS_Store
+.vscode/
